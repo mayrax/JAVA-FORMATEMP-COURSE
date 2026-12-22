@@ -1,0 +1,8 @@
+package net.bcsoft.primoProgettoSpringBoot.controller;
+
+import org.springframework.stereotype.Controller;
+
+@ControllerJava
+public class ControllerJava {
+
+}

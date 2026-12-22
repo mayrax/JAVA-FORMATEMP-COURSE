@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+	<title>Persone</title>
+		<link href="style.css" rel="stylesheet"></link>
+</head>
+<body>
+	<table border = 1>
+	    <tr>
+	        <th>Codice</th>
+	        <th>Città</th>
+	        <th>ID</th>
+	        <th>Regione</th>
+	    </tr>
+	    <tr th:each="seggio : ${listaSeggi}">
+	        <td th:text="${seggio.codice}"></td>
+	        <td th:text="${seggio.citta}"></td>
+	        <td th:text="${seggio.id}"></td>
+	        <td th:text="${seggio.regione}"></td>
+	    </tr>
+	</table>
+</body>
+</html>

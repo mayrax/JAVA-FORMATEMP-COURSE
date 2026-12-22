@@ -1,0 +1,6 @@
+package net.bcsoft.film.dao;
+
+import net.bcsoft.film.model.Premio;
+
+public interface PremioDao extends GenericDao<Premio> {
+}

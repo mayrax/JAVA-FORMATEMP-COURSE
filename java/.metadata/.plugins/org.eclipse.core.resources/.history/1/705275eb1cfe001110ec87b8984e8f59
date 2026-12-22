@@ -1,0 +1,6 @@
+package net.bcsoft.film.dao;
+
+import net.bcsoft.film.model.Film;
+
+public interface FilmDao extends GenericDao<Film> {
+}

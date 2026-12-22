@@ -1,0 +1,5 @@
+package net.bcsoft.arturo.controller;
+
+public class ClienteController {
+
+}

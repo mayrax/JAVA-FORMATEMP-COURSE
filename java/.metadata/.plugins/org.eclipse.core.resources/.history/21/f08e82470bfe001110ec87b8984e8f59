@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+	<title>Persone</title>
+		<link href="style.css" rel="stylesheet"></link>
+</head>
+<body>
+	<table border = 1>
+	    <tr>
+	        <th>ID</th>
+	        <th>Nome</th>
+	        <th>Cognome</th>
+	        <th>Codice fiscale</th>
+	        <th>Azioni</th>
+	    </tr>
+	    <tr th:each="p : ${listaPersone}">
+	        <td th:text="${p.id}"></td>
+	        <td th:text="${p.nome}"></td>
+	        <td th:text="${p.cognome}"></td>
+	        <td th:text="${p.codiceFiscale}"></td>
+	        <td><a th:href="@{/eliminaPersona/{id}(id=${p.id})}">Elimina</a></td>
+	    </tr>
+	</table>
+</body>
+</html>

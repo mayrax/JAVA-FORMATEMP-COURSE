@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    
+    <!--
+		<bean> -> è il tag pre creare l'istanza, la gestisce e la fornisce su richiesta
+		class -> è la proprietà che indica il nome completo (package e nome della classe)
+		id -> è l'identificatore univco del bean, che serve per recuperare il bean'		
+	-->
+    
+    
+	
+	<bean id="beanMotore" class="beans.Motore">
+    	<constructor-arg index="0" value="4"/>
+    	<constructor-arg index="1" value="diesel"/>
+	</bean>
+	
+	
+	<!--
+		MyBeanDue è dipendente da MyBean, ha bisogno di un oggetto MyBean
+		Crea un oggetto di tipo MyBeanDue e per costruirlo utilizza il
+		costruttore passandogli l'oggetto IlMioBean
+		constructor-arg -> è l'argomento da passare al costruttore
+		ref="..." -> indica l'argomento, l'altro bean
+	-->
+	
+	
+    <bean class="beans.Automobile" id="beanAutomobile">
+    	<constructor-arg index="0" value="4691hjwe"/>
+    	<constructor-arg index="1" value="toyota"/>
+    	<constructor-arg index="2" ref="beanMotore"/>
+    </bean>
+    
+    
+    <!-- alternativa costruttore spring xml
+    
+    <bean id="beanAutomobile" class="beans.Automobile">
+    	<property name="targa" value="4691hjwe"/>
+    	<property name="brand" value="toyota"/>
+    	<property name="motore" ref="beanMotore"/>
+	</bean>
+	
+	-->
+
+
+</beans>

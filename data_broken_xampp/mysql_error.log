@@ -1,0 +1,478 @@
+2026-11-18 10:53:30 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 2564
+2026-11-18 10:53:30 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-11-18 10:53:30 0 [Note] InnoDB: Uses event mutexes
+2026-11-18 10:53:30 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-11-18 10:53:30 0 [Note] InnoDB: Number of pools: 1
+2026-11-18 10:53:30 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-11-18 10:53:30 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-11-18 10:53:30 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-11-18 10:53:30 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=300288
+2026-11-18 10:53:31 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-11-18 10:53:31 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-11-18 10:53:31 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-11-18 10:53:31 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-11-18 10:53:31 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.
+2026-11-18 10:53:31 0 [Note] InnoDB: Waiting for purge to start
+2026-11-18 10:53:31 0 [Note] InnoDB: 10.4.32 started; log sequence number 300297; transaction id 170
+2026-11-18 10:53:31 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool
+2026-11-18 10:53:31 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-11-18 10:53:31 0 [Note] InnoDB: Buffer pool(s) load completed at 261118 10:53:31
+2026-11-18 10:53:31 0 [Note] Server socket created on IP: '::'.
+2026-11-18 12:20:07 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 9280
+2026-11-18 12:20:07 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-11-18 12:20:07 0 [Note] InnoDB: Uses event mutexes
+2026-11-18 12:20:07 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-11-18 12:20:07 0 [Note] InnoDB: Number of pools: 1
+2026-11-18 12:20:07 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-11-18 12:20:07 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-11-18 12:20:07 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-11-18 12:20:07 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=301038
+2026-11-18 12:20:07 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-11-18 12:20:07 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-11-18 12:20:07 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-11-18 12:20:07 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-11-18 12:20:07 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.
+2026-11-18 12:20:07 0 [Note] InnoDB: Waiting for purge to start
+2026-11-18 12:20:07 0 [Note] InnoDB: 10.4.32 started; log sequence number 301047; transaction id 195
+2026-11-18 12:20:07 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool
+2026-11-18 12:20:07 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-11-18 12:20:07 0 [Note] InnoDB: Buffer pool(s) load completed at 261118 12:20:07
+2026-11-18 12:20:07 0 [Note] Server socket created on IP: '::'.
+2026-11-18 14:55:45 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 1316
+2026-11-18 14:55:45 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-11-18 14:55:45 0 [Note] InnoDB: Uses event mutexes
+2026-11-18 14:55:45 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-11-18 14:55:45 0 [Note] InnoDB: Number of pools: 1
+2026-11-18 14:55:45 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-11-18 14:55:45 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-11-18 14:55:45 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-11-18 14:55:45 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=397011
+2026-11-18 14:55:46 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-11-18 14:55:46 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-11-18 14:55:46 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-11-18 14:55:46 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-11-18 14:55:46 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.
+2026-11-18 14:55:46 0 [Note] InnoDB: Waiting for purge to start
+2026-11-18 14:55:46 0 [Note] InnoDB: 10.4.32 started; log sequence number 397020; transaction id 315
+2026-11-18 14:55:46 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool
+2026-11-18 14:55:46 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-11-18 14:55:46 0 [Note] InnoDB: Buffer pool(s) load completed at 261118 14:55:46
+2026-11-18 14:55:46 0 [Note] Server socket created on IP: '::'.
+2026-11-20 12:21:26 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 8632
+2026-11-20 12:21:26 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-11-20 12:21:26 0 [Note] InnoDB: Uses event mutexes
+2026-11-20 12:21:26 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-11-20 12:21:26 0 [Note] InnoDB: Number of pools: 1
+2026-11-20 12:21:26 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-11-20 12:21:26 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-11-20 12:21:26 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-11-20 12:21:26 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=607864
+2026-11-20 12:21:26 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-11-20 12:21:26 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-11-20 12:21:26 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-11-20 12:21:26 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-11-20 12:21:26 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.
+2026-11-20 12:21:26 0 [Note] InnoDB: Waiting for purge to start
+2026-11-20 12:21:26 0 [Note] InnoDB: 10.4.32 started; log sequence number 607873; transaction id 649
+2026-11-20 12:21:26 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool
+2026-11-20 12:21:26 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-11-20 12:21:26 0 [Note] InnoDB: Buffer pool(s) load completed at 261120 12:21:26
+2026-11-20 12:21:26 0 [Note] Server socket created on IP: '::'.
+2026-12-10 11:40:19 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 8520
+Cannot find checkpoint record at LSN (1,0x5766)
+2026-12-10 11:40:19 0 [ERROR] mysqld.exe: Aria recovery failed. Please run aria_chk -r on all Aria tables and delete all aria_log.######## files
+2026-12-10 11:40:19 0 [ERROR] Plugin 'Aria' registration as a STORAGE ENGINE failed.
+2026-12-10 11:40:19 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-12-10 11:40:19 0 [Note] InnoDB: Uses event mutexes
+2026-12-10 11:40:19 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-12-10 11:40:19 0 [Note] InnoDB: Number of pools: 1
+2026-12-10 11:40:19 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-12-10 11:40:19 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-12-10 11:40:19 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-10 11:40:19 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=727864
+2026-12-10 11:40:19 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-12-10 11:40:19 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-12-10 11:40:19 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-10 11:40:19 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-10 11:40:19 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.
+2026-12-10 11:40:19 0 [Note] InnoDB: Waiting for purge to start
+2026-12-10 11:40:20 0 [Note] InnoDB: 10.4.32 started; log sequence number 727873; transaction id 883
+2026-12-10 11:40:20 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool
+2026-12-10 11:40:20 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-10 11:40:20 0 [ERROR] Could not open mysql.plugin table. Some plugins may be not loaded
+2026-12-10 11:40:20 0 [ERROR] Failed to initialize plugins.
+2026-12-10 11:40:20 0 [ERROR] Aborting
+2026-12-10 11:40:41 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 7684
+Cannot find checkpoint record at LSN (1,0x5766)
+2026-12-10 11:40:41 0 [ERROR] mysqld.exe: Aria recovery failed. Please run aria_chk -r on all Aria tables and delete all aria_log.######## files
+2026-12-10 11:40:41 0 [ERROR] Plugin 'Aria' registration as a STORAGE ENGINE failed.
+2026-12-10 11:40:41 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-12-10 11:40:41 0 [Note] InnoDB: Uses event mutexes
+2026-12-10 11:40:41 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-12-10 11:40:41 0 [Note] InnoDB: Number of pools: 1
+2026-12-10 11:40:41 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-12-10 11:40:41 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-12-10 11:40:41 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-10 11:40:41 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-12-10 11:40:41 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-10 11:40:41 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-10 11:40:41 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.
+2026-12-10 11:40:41 0 [Note] InnoDB: Waiting for purge to start
+2026-12-10 11:40:41 0 [Note] InnoDB: 10.4.32 started; log sequence number 727882; transaction id 883
+2026-12-10 11:40:41 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool
+2026-12-10 11:40:41 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-10 11:40:41 0 [Note] InnoDB: Buffer pool(s) load completed at 261210 11:40:41
+2026-12-10 11:40:41 0 [ERROR] Could not open mysql.plugin table. Some plugins may be not loaded
+2026-12-10 11:40:41 0 [ERROR] Failed to initialize plugins.
+2026-12-10 11:40:41 0 [ERROR] Aborting
+2026-12-10 11:41:02 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 340
+Cannot find checkpoint record at LSN (1,0x5766)
+2026-12-10 11:41:02 0 [ERROR] mysqld.exe: Aria recovery failed. Please run aria_chk -r on all Aria tables and delete all aria_log.######## files
+2026-12-10 11:41:02 0 [ERROR] Plugin 'Aria' registration as a STORAGE ENGINE failed.
+2026-12-10 11:41:02 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-12-10 11:41:02 0 [Note] InnoDB: Uses event mutexes
+2026-12-10 11:41:02 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-12-10 11:41:02 0 [Note] InnoDB: Number of pools: 1
+2026-12-10 11:41:02 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-12-10 11:41:02 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-12-10 11:41:02 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-10 11:41:02 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-12-10 11:41:02 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-10 11:41:02 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-10 11:41:02 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.
+2026-12-10 11:41:02 0 [Note] InnoDB: Waiting for purge to start
+2026-12-10 11:41:02 0 [Note] InnoDB: 10.4.32 started; log sequence number 727891; transaction id 883
+2026-12-10 11:41:02 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool
+2026-12-10 11:41:02 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-10 11:41:02 0 [Note] InnoDB: Buffer pool(s) load completed at 261210 11:41:02
+2026-12-10 11:41:02 0 [ERROR] Could not open mysql.plugin table. Some plugins may be not loaded
+2026-12-10 11:41:02 0 [ERROR] Failed to initialize plugins.
+2026-12-10 11:41:02 0 [ERROR] Aborting
+2026-12-10 11:42:12 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 13860
+Cannot find checkpoint record at LSN (1,0x5766)
+2026-12-10 11:42:12 0 [ERROR] mysqld.exe: Aria recovery failed. Please run aria_chk -r on all Aria tables and delete all aria_log.######## files
+2026-12-10 11:42:12 0 [ERROR] Plugin 'Aria' registration as a STORAGE ENGINE failed.
+2026-12-10 11:42:12 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-12-10 11:42:12 0 [Note] InnoDB: Uses event mutexes
+2026-12-10 11:42:12 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-12-10 11:42:12 0 [Note] InnoDB: Number of pools: 1
+2026-12-10 11:42:12 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-12-10 11:42:12 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-12-10 11:42:12 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-10 11:42:12 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-12-10 11:42:12 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-10 11:42:12 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-10 11:42:12 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.
+2026-12-10 11:42:12 0 [Note] InnoDB: Waiting for purge to start
+2026-12-10 11:42:12 0 [Note] InnoDB: 10.4.32 started; log sequence number 727900; transaction id 883
+2026-12-10 11:42:12 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool
+2026-12-10 11:42:12 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-10 11:42:12 0 [Note] InnoDB: Buffer pool(s) load completed at 261210 11:42:12
+2026-12-10 11:42:12 0 [ERROR] Could not open mysql.plugin table. Some plugins may be not loaded
+2026-12-10 11:42:12 0 [ERROR] Failed to initialize plugins.
+2026-12-10 11:42:12 0 [ERROR] Aborting
+2026-12-10 11:49:00 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 4660
+2026-12-10 11:49:00 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-12-10 11:49:00 0 [Note] InnoDB: Uses event mutexes
+2026-12-10 11:49:00 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-12-10 11:49:00 0 [Note] InnoDB: Number of pools: 1
+2026-12-10 11:49:00 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-12-10 11:49:00 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-12-10 11:49:00 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-10 11:49:00 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-12-10 11:49:00 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-10 11:49:00 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-10 11:49:00 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.
+2026-12-10 11:49:00 0 [Note] InnoDB: Waiting for purge to start
+2026-12-10 11:49:00 0 [Note] InnoDB: 10.4.32 started; log sequence number 727909; transaction id 883
+2026-12-10 11:49:00 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool
+2026-12-10 11:49:00 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-10 11:49:00 0 [Note] InnoDB: Buffer pool(s) load completed at 261210 11:49:00
+2026-12-10 11:49:00 0 [Note] Zerofilling moved table:  '.\mysql\plugin'
+2026-12-10 11:49:00 0 [Note] Zerofilling moved table:  '.\mysql\servers'
+2026-12-10 11:49:00 0 [Note] Server socket created on IP: '::'.
+2026-12-10 11:55:19 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 4108
+2026-12-10 11:55:19 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-12-10 11:55:19 0 [Note] InnoDB: Uses event mutexes
+2026-12-10 11:55:19 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-12-10 11:55:19 0 [Note] InnoDB: Number of pools: 1
+2026-12-10 11:55:19 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-12-10 11:55:19 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-12-10 11:55:19 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-10 11:55:19 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=727909
+2026-12-10 11:55:19 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-12-10 11:55:19 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-12-10 11:55:19 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-10 11:55:19 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-10 11:55:19 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.
+2026-12-10 11:55:19 0 [Note] InnoDB: Waiting for purge to start
+2026-12-10 11:55:19 0 [Note] InnoDB: 10.4.32 started; log sequence number 727918; transaction id 883
+2026-12-10 11:55:19 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool
+2026-12-10 11:55:19 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-10 11:55:19 0 [Note] InnoDB: Buffer pool(s) load completed at 261210 11:55:19
+2026-12-10 11:55:19 0 [Note] Server socket created on IP: '::'.
+2026-12-10 15:52:13 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 6448
+2026-12-10 15:52:13 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-12-10 15:52:13 0 [Note] InnoDB: Uses event mutexes
+2026-12-10 15:52:13 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-12-10 15:52:13 0 [Note] InnoDB: Number of pools: 1
+2026-12-10 15:52:13 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-12-10 15:52:13 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-12-10 15:52:13 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-10 15:52:13 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=731673
+2026-12-10 15:52:14 0 [Note] InnoDB: Starting final batch to recover 13 pages from redo log.
+2026-12-10 15:52:14 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-12-10 15:52:14 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-12-10 15:52:14 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-10 15:52:14 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-10 15:52:14 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.
+2026-12-10 15:52:14 0 [Note] InnoDB: Waiting for purge to start
+2026-12-10 15:52:14 0 [Note] InnoDB: 10.4.32 started; log sequence number 731822; transaction id 915
+2026-12-10 15:52:14 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool
+2026-12-10 15:52:14 0 [Note] InnoDB: Buffer pool(s) load completed at 261210 15:52:14
+2026-12-10 15:52:14 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-10 15:52:14 0 [Note] Server socket created on IP: '::'.
+2026-12-10 15:52:34 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 11544
+2026-12-10 15:52:34 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-12-10 15:52:34 0 [Note] InnoDB: Uses event mutexes
+2026-12-10 15:52:34 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-12-10 15:52:34 0 [Note] InnoDB: Number of pools: 1
+2026-12-10 15:52:34 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-12-10 15:52:34 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-12-10 15:52:34 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-10 15:52:34 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=728288
+2026-12-10 15:52:34 0 [Note] InnoDB: Starting final batch to recover 13 pages from redo log.
+2026-12-10 15:52:35 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-12-10 15:52:35 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-12-10 15:52:35 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-10 15:52:35 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-10 15:52:35 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.
+2026-12-10 15:52:35 0 [Note] InnoDB: Waiting for purge to start
+2026-12-10 15:52:35 0 [Note] InnoDB: 10.4.32 started; log sequence number 731971; transaction id 915
+2026-12-10 15:52:35 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool
+2026-12-10 15:52:35 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-10 15:52:35 0 [Note] InnoDB: Buffer pool(s) load completed at 261210 15:52:35
+2026-12-10 15:52:35 0 [Note] Server socket created on IP: '::'.
+2026-12-10 15:54:01 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 14632
+2026-12-10 15:54:01 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-12-10 15:54:01 0 [Note] InnoDB: Uses event mutexes
+2026-12-10 15:54:01 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-12-10 15:54:01 0 [Note] InnoDB: Number of pools: 1
+2026-12-10 15:54:01 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-12-10 15:54:02 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-12-10 15:54:02 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-10 15:54:02 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-12-10 15:54:02 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-10 15:54:02 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-10 15:54:02 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.
+2026-12-10 15:54:02 0 [Note] InnoDB: Waiting for purge to start
+2026-12-10 15:54:02 0 [Note] InnoDB: 10.4.32 started; log sequence number 732285; transaction id 915
+2026-12-10 15:54:02 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool
+2026-12-10 15:54:02 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-10 15:54:02 0 [Note] InnoDB: Buffer pool(s) load completed at 261210 15:54:02
+2026-12-10 15:54:02 0 [Note] Server socket created on IP: '::'.
+2026-12-10 15:54:35 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 1088
+2026-12-10 15:54:35 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-12-10 15:54:35 0 [Note] InnoDB: Uses event mutexes
+2026-12-10 15:54:35 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-12-10 15:54:35 0 [Note] InnoDB: Number of pools: 1
+2026-12-10 15:54:35 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-12-10 15:54:35 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-12-10 15:54:35 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-10 15:54:35 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-12-10 15:54:35 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-10 15:54:35 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-10 15:54:35 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.
+2026-12-10 15:54:35 0 [Note] InnoDB: Waiting for purge to start
+2026-12-10 15:54:35 0 [Note] InnoDB: 10.4.32 started; log sequence number 732294; transaction id 915
+2026-12-10 15:54:35 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool
+2026-12-10 15:54:35 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-10 15:54:35 0 [Note] InnoDB: Buffer pool(s) load completed at 261210 15:54:35
+2026-12-10 15:54:35 0 [Note] Zerofilling moved table:  '.\mysql\plugin'
+2026-12-10 15:54:35 0 [Note] Zerofilling moved table:  '.\mysql\servers'
+2026-12-10 15:54:36 0 [Note] Server socket created on IP: '::'.
+2026-12-10 15:55:39 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 4928
+2026-12-10 15:55:39 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-12-10 15:55:39 0 [Note] InnoDB: Uses event mutexes
+2026-12-10 15:55:39 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-12-10 15:55:39 0 [Note] InnoDB: Number of pools: 1
+2026-12-10 15:55:39 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-12-10 15:55:39 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-12-10 15:55:39 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-10 15:55:39 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-12-10 15:55:39 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-10 15:55:39 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-10 15:55:39 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.
+2026-12-10 15:55:39 0 [Note] InnoDB: Waiting for purge to start
+2026-12-10 15:55:39 0 [Note] InnoDB: 10.4.32 started; log sequence number 732303; transaction id 915
+2026-12-10 15:55:39 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool
+2026-12-10 15:55:39 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-10 15:55:39 0 [Note] InnoDB: Buffer pool(s) load completed at 261210 15:55:39
+2026-12-10 15:55:39 0 [Note] Zerofilling moved table:  '.\mysql\plugin'
+2026-12-10 15:55:39 0 [Note] Zerofilling moved table:  '.\mysql\servers'
+2026-12-10 15:55:39 0 [Note] Server socket created on IP: '::'.
+2026-12-10 15:56:07 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 14112
+2026-12-10 15:56:07 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-12-10 15:56:07 0 [Note] InnoDB: Uses event mutexes
+2026-12-10 15:56:07 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-12-10 15:56:07 0 [Note] InnoDB: Number of pools: 1
+2026-12-10 15:56:07 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-12-10 15:56:07 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-12-10 15:56:07 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-10 15:56:07 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-12-10 15:56:07 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-10 15:56:07 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-10 15:56:07 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.
+2026-12-10 15:56:07 0 [Note] InnoDB: Waiting for purge to start
+2026-12-10 15:56:07 0 [Note] InnoDB: 10.4.32 started; log sequence number 732312; transaction id 915
+2026-12-10 15:56:07 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool
+2026-12-10 15:56:07 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-10 15:56:07 0 [Note] InnoDB: Buffer pool(s) load completed at 261210 15:56:07
+2026-12-10 15:56:07 0 [Note] Zerofilling moved table:  '.\mysql\plugin'
+2026-12-10 15:56:07 0 [Note] Zerofilling moved table:  '.\mysql\servers'
+2026-12-10 15:56:07 0 [Note] Server socket created on IP: '::'.
+2026-12-10 16:01:32 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 16144
+2026-12-10 16:01:32 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-12-10 16:01:32 0 [Note] InnoDB: Uses event mutexes
+2026-12-10 16:01:32 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-12-10 16:01:32 0 [Note] InnoDB: Number of pools: 1
+2026-12-10 16:01:32 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-12-10 16:01:32 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-12-10 16:01:32 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-10 16:01:32 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-12-10 16:01:32 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-10 16:01:32 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-10 16:01:32 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.
+2026-12-10 16:01:32 0 [Note] InnoDB: Waiting for purge to start
+2026-12-10 16:01:32 0 [Note] InnoDB: 10.4.32 started; log sequence number 732321; transaction id 915
+2026-12-10 16:01:32 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool
+2026-12-10 16:01:32 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-10 16:01:32 0 [Note] InnoDB: Buffer pool(s) load completed at 261210 16:01:32
+2026-12-10 16:01:32 0 [Note] Server socket created on IP: '::'.
+2026-12-10 16:02:39 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 18272
+2026-12-10 16:02:39 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-12-10 16:02:39 0 [Note] InnoDB: Uses event mutexes
+2026-12-10 16:02:39 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-12-10 16:02:39 0 [Note] InnoDB: Number of pools: 1
+2026-12-10 16:02:39 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-12-10 16:02:39 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-12-10 16:02:39 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-10 16:02:39 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=300288
+2026-12-10 16:02:39 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-12-10 16:02:39 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-12-10 16:02:39 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-10 16:02:39 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-10 16:02:39 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.
+2026-12-10 16:02:39 0 [Note] InnoDB: Waiting for purge to start
+2026-12-10 16:02:40 0 [Note] InnoDB: 10.4.32 started; log sequence number 300297; transaction id 170
+2026-12-10 16:02:40 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool
+2026-12-10 16:02:40 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-10 16:02:40 0 [Note] InnoDB: Buffer pool(s) load completed at 261210 16:02:40
+2026-12-10 16:02:40 0 [Note] Server socket created on IP: '::'.
+2026-12-11 16:28:45 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 13484
+2026-12-11 16:28:45 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-12-11 16:28:45 0 [Note] InnoDB: Uses event mutexes
+2026-12-11 16:28:45 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-12-11 16:28:45 0 [Note] InnoDB: Number of pools: 1
+2026-12-11 16:28:45 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-12-11 16:28:46 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-12-11 16:28:46 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-11 16:28:46 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=323014
+2026-12-11 16:28:46 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-12-11 16:28:46 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-12-11 16:28:46 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-11 16:28:46 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-11 16:28:46 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.
+2026-12-11 16:28:46 0 [Note] InnoDB: Waiting for purge to start
+2026-12-11 16:28:46 0 [Note] InnoDB: 10.4.32 started; log sequence number 323023; transaction id 264
+2026-12-11 16:28:46 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool
+2026-12-11 16:28:46 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-11 16:28:46 0 [Note] InnoDB: Buffer pool(s) load completed at 261211 16:28:46
+2026-12-11 16:28:46 0 [Note] Server socket created on IP: '::'.
+2026-12-14 16:05:54 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 10220
+2026-12-14 16:05:54 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-12-14 16:05:54 0 [Note] InnoDB: Uses event mutexes
+2026-12-14 16:05:54 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-12-14 16:05:54 0 [Note] InnoDB: Number of pools: 1
+2026-12-14 16:05:54 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-12-14 16:05:54 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-12-14 16:05:54 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-14 16:05:54 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=324682
+2026-12-14 16:05:54 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-12-14 16:05:54 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-12-14 16:05:54 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-14 16:05:54 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-14 16:05:54 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.
+2026-12-14 16:05:54 0 [Note] InnoDB: Waiting for purge to start
+2026-12-14 16:05:54 0 [Note] InnoDB: 10.4.32 started; log sequence number 324691; transaction id 287
+2026-12-14 16:05:54 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool
+2026-12-14 16:05:54 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-14 16:05:54 0 [Note] InnoDB: Buffer pool(s) load completed at 261214 16:05:54
+2026-12-14 16:05:54 0 [Note] Server socket created on IP: '::'.
+2026-12-15 10:10:09 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 4372
+2026-12-15 10:10:09 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-12-15 10:10:09 0 [Note] InnoDB: Uses event mutexes
+2026-12-15 10:10:09 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-12-15 10:10:09 0 [Note] InnoDB: Number of pools: 1
+2026-12-15 10:10:09 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-12-15 10:10:09 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-12-15 10:10:09 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-15 10:10:09 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=655026
+2026-12-15 10:10:10 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-12-15 10:10:10 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-12-15 10:10:10 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-15 10:10:10 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-15 10:10:10 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.
+2026-12-15 10:10:10 0 [Note] InnoDB: Waiting for purge to start
+2026-12-15 10:10:10 0 [Note] InnoDB: 10.4.32 started; log sequence number 655035; transaction id 480
+2026-12-15 10:10:10 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool
+2026-12-15 10:10:10 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-15 10:10:10 0 [Note] InnoDB: Buffer pool(s) load completed at 261215 10:10:10
+2026-12-15 10:10:10 0 [Note] Server socket created on IP: '::'.
+2026-12-18 11:43:20 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 10928
+Cannot find checkpoint record at LSN (1,0x5556)
+2026-12-18 11:43:20 0 [ERROR] mysqld.exe: Aria recovery failed. Please run aria_chk -r on all Aria tables and delete all aria_log.######## files
+2026-12-18 11:43:20 0 [ERROR] Plugin 'Aria' registration as a STORAGE ENGINE failed.
+2026-12-18 11:43:20 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-12-18 11:43:20 0 [Note] InnoDB: Uses event mutexes
+2026-12-18 11:43:20 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-12-18 11:43:20 0 [Note] InnoDB: Number of pools: 1
+2026-12-18 11:43:20 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-12-18 11:43:20 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-12-18 11:43:20 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-18 11:43:20 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=1053251
+2026-12-18 11:43:21 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-12-18 11:43:21 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-12-18 11:43:21 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-18 11:43:21 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-18 11:43:21 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.
+2026-12-18 11:43:21 0 [Note] InnoDB: Waiting for purge to start
+2026-12-18 11:43:21 0 [Note] InnoDB: 10.4.32 started; log sequence number 1053260; transaction id 831
+2026-12-18 11:43:21 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool
+2026-12-18 11:43:21 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-18 11:43:21 0 [ERROR] Could not open mysql.plugin table. Some plugins may be not loaded
+2026-12-18 11:43:21 0 [ERROR] Failed to initialize plugins.
+2026-12-18 11:43:21 0 [ERROR] Aborting
+2026-12-18 11:43:27 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 3700
+Cannot find checkpoint record at LSN (1,0x5556)
+2026-12-18 11:43:27 0 [ERROR] mysqld.exe: Aria recovery failed. Please run aria_chk -r on all Aria tables and delete all aria_log.######## files
+2026-12-18 11:43:27 0 [ERROR] Plugin 'Aria' registration as a STORAGE ENGINE failed.
+2026-12-18 11:43:27 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-12-18 11:43:27 0 [Note] InnoDB: Uses event mutexes
+2026-12-18 11:43:27 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-12-18 11:43:27 0 [Note] InnoDB: Number of pools: 1
+2026-12-18 11:43:27 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-12-18 11:43:27 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-12-18 11:43:27 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-18 11:43:27 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-12-18 11:43:27 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-18 11:43:27 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-18 11:43:27 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.
+2026-12-18 11:43:27 0 [Note] InnoDB: Waiting for purge to start
+2026-12-18 11:43:28 0 [Note] InnoDB: 10.4.32 started; log sequence number 1053269; transaction id 831
+2026-12-18 11:43:28 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool
+2026-12-18 11:43:28 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-18 11:43:28 0 [Note] InnoDB: Buffer pool(s) load completed at 261218 11:43:28
+2026-12-18 11:43:28 0 [ERROR] Could not open mysql.plugin table. Some plugins may be not loaded
+2026-12-18 11:43:28 0 [ERROR] Failed to initialize plugins.
+2026-12-18 11:43:28 0 [ERROR] Aborting

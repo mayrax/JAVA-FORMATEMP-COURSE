@@ -1,0 +1,5 @@
+package net.bcsoft.arturo.service;
+
+public class SeggioElettoraleService {
+
+}

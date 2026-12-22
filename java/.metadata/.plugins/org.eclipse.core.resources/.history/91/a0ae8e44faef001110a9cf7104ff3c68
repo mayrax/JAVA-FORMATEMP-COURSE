@@ -1,0 +1,11 @@
+package esercitazione2;
+
+public class ContrattoMobile extends ContrattoTelefonico{
+	
+	private static double COSTO_RISPOSTA = 0.25;
+	
+	ContrattoMobile(int numero, String nome){
+		super(numero,nome);
+	}
+
+}

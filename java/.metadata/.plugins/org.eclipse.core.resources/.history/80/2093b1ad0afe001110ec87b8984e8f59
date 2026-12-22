@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    background: #f5f6f8;
+    color: #222;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background: #1f4e79;
+    color: #fff;
+}
+
+tr:nth-child(even) {
+    background: #eef2f7;
+}
+
+a {
+    color: #b00020;
+}

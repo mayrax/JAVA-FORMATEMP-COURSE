@@ -1,0 +1,9 @@
+spring.application.name=springbootmvc
+spring.datasource.url=jbdc:mysql://localhost:3306/esempiomvc
+spring.datasource.username=root
+#spring.datasource.password=miaPassword
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+spring.jpa.show-sql=true
+spring.jpa.hibernate.ddl-auto=update
+
+server.port=8081

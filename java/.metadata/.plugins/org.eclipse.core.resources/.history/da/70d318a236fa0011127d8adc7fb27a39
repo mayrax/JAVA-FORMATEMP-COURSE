@@ -1,0 +1,15 @@
+
+
+package net.bcsoft.primoProggettoSpringBoot;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class PrimoProggettoSpringBootApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(PrimoProggettoSpringBootApplication.class, args);
+	}
+
+}

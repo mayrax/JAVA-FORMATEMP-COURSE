@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+	<head>
+		<meta charset="UTF-8">
+		<title>Dimostrazione Controller</title>
+	</head>
+
+	<body>
+		<h1>Esercizio Spring Boot: parametri URL</h1>
+
+		<!-- th:text sostituisce il contenuto del tag con il valore di ${testo},
+		     cioè quello che il controller ha messo nel Model -->
+		<p th:text="${testo}"></p>
+	</body>
+
+</html>

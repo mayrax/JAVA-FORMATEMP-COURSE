@@ -1,0 +1,13 @@
+package esercizio9;
+
+public class Serializzazione {
+
+	public static void main(String[] args) {
+		
+		Libro li = new Libro("il signore degli anelli","tolkien",21);
+		
+		System.out.println(li);
+
+	}
+
+}

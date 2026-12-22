@@ -1,0 +1,33 @@
+package net.bcsoft.arturo.service;
+
+import java.util.List;
+
+import net.bcsoft.arturo.model.Persona;
+
+public class PersonaService implements InterfacciaService<Persona>{
+
+	@Override
+	public Persona getById(int id) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public void save(Persona Object) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public List<Persona> getAll() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public void deleteById(int id) {
+		// TODO Auto-generated method stub
+		
+	}
+
+}

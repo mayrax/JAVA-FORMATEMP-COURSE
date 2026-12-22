@@ -1,0 +1,13 @@
+
+public class Animale {
+	
+	int eta;
+	String nome;
+	String razza;
+
+	public static void main(String[] args) {
+		
+
+	}
+
+}

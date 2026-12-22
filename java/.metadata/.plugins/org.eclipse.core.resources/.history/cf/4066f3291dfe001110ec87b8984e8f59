@@ -1,0 +1,45 @@
+package net.bcsoft.arturo.dao;
+
+import java.util.List;
+
+import org.springframework.stereotype.Repository;
+import org.springframework.transaction.annotation.Transactional;
+
+import jakarta.persistence.EntityManager;
+import jakarta.persistence.PersistenceContext;
+import net.bcsoft.film.model.Film;
+
+@Repository
+@Transactional
+public class FilmDaoImpl implements FilmDao {
+
+    @PersistenceContext
+    private EntityManager entityManager;
+
+    @Override
+    public Film save(Film entity) {
+        if (entity.getId() == null) {
+            entityManager.persist(entity); // nuovo: INSERT
+            return entity;
+        }
+        return entityManager.merge(entity); // esistente: UPDATE
+    }
+
+    @Override
+    public Film findById(Long id) {
+        return entityManager.find(Film.class, id); // null se non esiste
+    }
+
+    @Override
+    public List<Film> findAll() {
+        return entityManager.createQuery("select e from Film e", Film.class).getResultList();
+    }
+
+    @Override
+    public void deleteById(Long id) {
+        Film entity = entityManager.find(Film.class, id);
+        if (entity != null) {
+            entityManager.remove(entity);
+        }
+    }
+}

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+	<title>Clienti</title>
+		<link href="style.css" rel="stylesheet"></link>
+</head>
+<body>
+    <table border="1">
+        <tr><th>ID</th><th>Nome</th></tr>
+        <tr th:each="c : ${listaClienti}">
+            <td th:text="${c.prenotazione}"></td>
+            <td th:text="${c.nome}"></td>
+        </tr>
+    </table>
+</body>
+</html>

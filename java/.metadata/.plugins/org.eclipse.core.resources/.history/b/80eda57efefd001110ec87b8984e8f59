@@ -1,0 +1,42 @@
+package net.bcsoft.arturo.service;
+
+import java.util.List;
+
+import net.bcsoft.arturo.model.TesseraElettorale;
+import net.bcsoft.arturo.repository.TesseraRepository;
+
+public class TesseraElettoraleService implements InterfacciaService<TesseraElettorale>{
+	
+	public final TesseraRepository tesseraRepository;
+	
+
+	public TesseraElettoraleService(TesseraRepository tesseraRepository) {
+		super();
+		this.tesseraRepository = tesseraRepository;
+	}
+
+	@Override
+	public TesseraElettorale getById(int id) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public void save(TesseraElettorale tesseraRepository) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public List<TesseraElettorale> getAll() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public void deleteById(int id) {
+		// TODO Auto-generated method stub
+		
+	}
+
+}

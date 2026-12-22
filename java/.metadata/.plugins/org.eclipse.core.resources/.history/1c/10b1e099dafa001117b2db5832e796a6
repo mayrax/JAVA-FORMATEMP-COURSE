@@ -1,0 +1,14 @@
+package net.bcsoft.arturo.repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import net.bcsoft.arturo.model.Studente;
+
+//JpaRepository interfaccia che permette di gestire il database
+// tramite gli oggetti java senza scrivere noi il codice
+// gli passiamo Integer perchè in questo caso gli andiamo a passare Id
+// ovvero chiave primaria
+
+public interface StudenteRepository extends JpaRepository<Studente, Integer>{
+
+}

@@ -1,0 +1,29 @@
+package Main;
+
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+
+import beans.Ordinazione;
+import beans.Pizza;
+import configurazione.Configurazione;
+
+public class Main {
+	public static void main(String[] args) {
+		
+		// importazione di un singolo file di configurazione che importa a sua volta pizzaConfig
+		AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext(Configurazione.class);
+		
+		Pizza rossa = context.getBean("PizzaRossa", Pizza.class);
+		Pizza bianca = context.getBean("PizzaBianca", Pizza.class);
+		
+		System.out.println(rossa.descrivi());
+		System.out.println(bianca.descrivi());
+		
+		
+		Ordinazione ordinazione = context.getBean(Ordinazione.class);
+		
+		System.out.println(ordinazione.riepilogo());
+		
+		context.close();
+	}
+
+}

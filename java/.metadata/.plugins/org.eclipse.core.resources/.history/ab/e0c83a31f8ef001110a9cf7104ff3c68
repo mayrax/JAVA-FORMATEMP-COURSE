@@ -1,0 +1,50 @@
+package esercitazione2;
+
+public class ContrattoTelefonico {
+	private int numero;
+	private String nome;
+	private int secondiChiamata;
+	private static double COSTO_AL_SECONDO = 0.02;
+	private double bolletta;
+	
+	ContrattoTelefonico(){
+		
+	}
+	
+	ContrattoTelefonico(int numero, String nome, int secondiChiamata){
+		this.numero = numero;
+		this.nome = nome;
+		this.secondiChiamata = secondiChiamata;
+	}
+	
+	public int getNumero() {
+		return numero;
+	}
+	public void setNumero(int numero) {
+		this.numero = numero;
+	}
+	public String getNome() {
+		return nome;
+	}
+	public void setNome(String nome) {
+		this.nome = nome;
+	}
+	public int getSecondiChiamata() {
+		return secondiChiamata;
+	}
+	public void setSecondiChiamata(int secondiChiamata) {
+		this.secondiChiamata = secondiChiamata;
+	}
+	public double getBolletta() {
+		return bolletta;
+	}
+	public void setBolletta(double bolletta) {
+		this.bolletta = bolletta;
+	}
+
+	
+	public double costoChiamata() {
+		bolletta = this.secondiChiamata * COSTO_AL_SECONDO;
+		return bolletta;
+	}
+}

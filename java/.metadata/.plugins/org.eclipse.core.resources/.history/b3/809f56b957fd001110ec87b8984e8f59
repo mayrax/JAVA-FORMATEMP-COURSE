@@ -1,0 +1,23 @@
+package net.bcsoft.arturo.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.GetMapping;
+
+import net.bcsoft.arturo.service.ClienteServiceImpl;
+
+@Controller
+public class ClienteController {
+
+    private final ClienteServiceImpl clienteService;
+
+    public ClienteController(ClienteServiceImpl clienteService) {
+        this.clienteService = clienteService;
+    }
+
+    @GetMapping("/clienti") // http://localhost:8080/clienti
+    public String listaClienti(Model model) {
+        model.addAttribute("listaClienti", clienteService.getAll());
+        return "clienti"; // apre templates/clienti.html
+    }
+}

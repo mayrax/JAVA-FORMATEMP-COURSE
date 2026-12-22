@@ -1,0 +1,5 @@
+package esercitazione2;
+
+public class ContrattoFisso extends ContrattoTelefonico{
+
+}

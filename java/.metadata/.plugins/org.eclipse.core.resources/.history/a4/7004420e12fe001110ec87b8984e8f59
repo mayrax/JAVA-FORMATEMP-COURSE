@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+	<title>Persone</title>
+		<link href="style.css" rel="stylesheet"></link>
+</head>
+<body>
+	<h1>Persone</h1>
+	<p><a th:href="@{/nuovaPersona}">Nuova persona</a></p>
+	<table border = 1>
+	    <tr>
+	        <th>ID</th>
+	        <th>Nome</th>
+	        <th>Cognome</th>
+	        <th>Codice fiscale</th>
+	        <th>Azioni</th>
+	    </tr>
+	    <tr th:each="persona : ${listaPersone}">
+	        <td th:text="${persona.id}"></td>
+	        <td th:text="${persona.nome}"></td>
+	        <td th:text="${persona.cognome}"></td>
+	        <td th:text="${persona.codiceFiscale}"></td>
+	        <td>
+				<a th:href="@{/modificaPersona/{id}(id=${p.id})}">Modifica</a>
+				<a th:href="@{/eliminaPersona/{id}(id=${persona.id})}">Elimina</a>
+			</td>
+	    </tr>
+	</table>
+</body>
+</html>

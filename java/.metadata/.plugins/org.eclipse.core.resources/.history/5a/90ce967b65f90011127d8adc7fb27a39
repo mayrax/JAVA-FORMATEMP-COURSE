@@ -1,0 +1,19 @@
+package esercizioSpringXML;
+
+import beans.Automobile;
+import beans.Motore;
+
+public class Main {
+
+	public static void main(String[] args) {
+		
+		// java
+		Motore motore = new Motore(4, "diesel");
+		
+		Automobile auto = new Automobile("4691hjwe","toyota", motore);
+		
+		System.out.println(auto);
+
+	}
+
+}

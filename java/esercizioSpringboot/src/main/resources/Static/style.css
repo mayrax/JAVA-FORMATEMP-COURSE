@@ -1,0 +1,29 @@
+body{
+	background-color: rgb(168, 255, 226);
+	font-family: Arial, Helvetica, sans-serif;
+	text-align: center;
+}
+
+table{
+	margin: auto;
+}
+
+th,td{
+	border: 1px solid #555;
+	padding: 10px 20px;
+	text-align: center;
+}
+
+form{
+	display: flex;
+	flex-direction: column;
+	gap:12 px;
+	max-width: 650px;
+	margin: 20px auto;
+	padding: 25px;
+}
+
+button{
+	padding: 5px 10px;
+	cursor: pointer;
+}

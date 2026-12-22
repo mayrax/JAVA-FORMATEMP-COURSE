@@ -1,0 +1,151 @@
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.sql.Statement;
+
+public class Main {
+
+	public static void main(String[] args) {
+		// aggiungo un gatto
+		aggiungiGatto(1,"garfield",10,"arancione");
+
+	}
+	
+	
+	public static void aggiungiGatto(int microchip, String nome, int eta, String colore_pelo) {
+		
+		Connection conn = null;
+		PreparedStatement stmt = null;
+		
+		
+		String url = "jdbc:mysql://localhost:3306/gatti"; 
+		String username = "root"; 
+		String password = ""; 
+		
+		
+		try {
+			
+			// Caricamento del driver relativo a mysql
+			Class.forName("com.mysql.cj.jdbc.Driver");
+			
+			conn = DriverManager.getConnection(url,username,password);
+			
+			String query = "INSERT INTO gatto (microchip, nome, eta, colore_pelo) VALUES (?,?,?,?);";
+			stmt = conn.prepareStatement(query);
+			stmt.setInt(1,microchip); 
+			stmt.setString(2, nome);
+			stmt.setInt(3, eta);
+			stmt.setString(4, colore_pelo);
+			
+			boolean check = stmt.execute();
+			
+			if(check) {
+				System.out.println("è stata eseguito una select con successo");
+			}else {
+				System.out.println("operazione avvenuta con successo");
+			}
+			
+			
+			
+		}catch(ClassNotFoundException e){
+			e.printStackTrace();
+			System.out.println("Classe non trovata");
+		}catch (SQLException e) {
+			e.printStackTrace();
+			System.out.println("Eccezione specifica di SQL");
+		} catch (Exception e) {
+			e.printStackTrace();
+			System.out.println("Eccezione generica");
+		}finally {
+			if (stmt != null) {
+				try {
+					stmt.close();
+					stmt = null;
+				} catch (SQLException e) {
+					e.printStackTrace();
+					System.out.println("Problemi durante la chiusura dello statement");
+				}
+			}
+
+			if (conn != null) {
+				try {
+				conn.close();
+					conn = null;
+				} catch (SQLException e) {
+					e.printStackTrace();
+					System.out.println("Problemi durante la chiusura di connection");
+				}
+			}
+		}
+	}
+	
+	
+	
+	
+	
+	public static void stampaGatti() {
+		
+		Connection conn = null;
+		PreparedStatement stmt = null;
+		
+		ResultSet rs = null;
+		
+		
+		String url = "jdbc:mysql://localhost:3306/gatti"; 
+		String username = "root"; 
+		String password = ""; 
+		
+		
+		try {
+			
+			// Caricamento del driver relativo a mysql
+			Class.forName("com.mysql.cj.jdbc.Driver");
+			
+			conn = DriverManager.getConnection(url,username,password);
+			
+			stmt = conn.createStatement();
+			
+			String query = "SELECT * FROM gatto";
+			
+			rs = stmt.executeQuery(query);
+			
+			while(rs.next()) {
+				System.out.println("gatto -> " + rs.getInt(1) + " nome: "+ rs.getString(2)
+				+ " eta: " + rs.getString(3) + " Colore pelo: " + rs.getDouble(4));
+			}
+			
+		}catch(ClassNotFoundException e){
+			e.printStackTrace();
+			System.out.println("Classe non trovata");
+		}catch (SQLException e) {
+			e.printStackTrace();
+			System.out.println("Eccezione specifica di SQL");
+		} catch (Exception e) {
+			e.printStackTrace();
+			System.out.println("Eccezione generica");
+		}finally {
+			if (stmt != null) {
+				try {
+					stmt.close();
+					stmt = null;
+				} catch (SQLException e) {
+					e.printStackTrace();
+					System.out.println("Problemi durante la chiusura dello statement");
+				}
+			}
+
+			if (conn != null) {
+				try {
+					conn.close();
+					conn = null;
+				} catch (SQLException e) {
+					e.printStackTrace();
+					System.out.println("Problemi durante la chiusura di connection");
+				}
+			}
+		}
+	}
+
+}

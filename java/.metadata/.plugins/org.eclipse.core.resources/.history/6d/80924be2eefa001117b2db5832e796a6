@@ -1,0 +1,5 @@
+package net.bcsoft.arturo.config;
+
+public class LoadDatabase {
+
+}

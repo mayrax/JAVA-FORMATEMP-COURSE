@@ -1,0 +1,49 @@
+package net.bcsoft.arturo.service;
+
+import java.util.List;
+
+import net.bcsoft.arturo.model.Libro;
+
+public class LibroServiceImpl implements InterfacciaService<Libro> {
+
+	private final libroRepository;
+	
+	
+	
+	
+	
+	@Override
+	public Libro getObjectById(int id) {
+		Libro libro = libroRepository.findById(id).orElse(null)
+		return null;
+	}
+
+
+	@Override
+	public void saveObject(Object Object) {
+		
+		
+	}
+
+	@Override
+	public List getAllObject() {
+		
+		Lis<Libro> listaLibri = libroRepository.findALL();
+		return listaLibri;
+	}
+
+	@Override
+	public void deleteObjectById(int id) {
+		libroRepository.deleteById(id);
+		
+		
+	}
+
+
+	@Override
+	public void saveObject(Libro Object) {
+		// TODO Auto-generated method stub
+		
+	}
+
+}

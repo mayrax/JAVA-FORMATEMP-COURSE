@@ -1,0 +1,30 @@
+package esercitazione2;
+
+public class TestContrattoTelefonico {
+
+	public static void main(String[] args) {
+		ContrattoTelefonico ct = new ContrattoTelefonico(32423434234L, "gianni");
+		
+		ContrattoFisso cf = new ContrattoFisso(36623421298L, "marco", "via martini 12, milano");
+		
+		ContrattoMobile cm = new ContrattoMobile(38823424401L, "luigi");
+
+		
+		ct.chiamata(36623421298L, 200);
+		cf.risposta();
+		System.out.println(ct.costoChiamata());
+		System.out.println(ct.getChiamata());
+		System.out.println(ct.getRisposta());
+		
+		
+		cf.chiamata(38823424401L, 430);
+		cm.risposta();
+		System.out.println(cf.costoChiamata());
+		
+		cm.chiamata(32423434234L, 520);
+		ct.risposta();
+		System.out.println(cm.costoChiamata());
+		
+	}
+
+}

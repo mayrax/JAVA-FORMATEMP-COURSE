@@ -1,0 +1,55 @@
+package net.bcsoft.arturo.service;
+
+import java.util.List;
+
+import java.util.Optional;
+
+import org.springframework.stereotype.Service;
+
+import net.bcsoft.arturo.model.Studente;
+import net.bcsoft.arturo.repository.StudenteRepository;
+
+@Service
+public class StudenteServiceImpl implements InterfacciaService<Studente>{
+	
+	private final StudenteRepository studenteRepository;
+	
+	public StudenteServiceImpl(StudenteRepository studenteRepository) {
+		super();
+		this.studenteRepository = studenteRepository;
+	}
+
+	@Override
+	public Studente getObjectById(int id) {
+		// Optional è un contentitore e i suoi oggetti possono assumere valori null
+		// fatto per gestire in maniera sicura le eccezioni
+		Optional<Studente> optional = studenteRepository.findById(id);
+		
+		Studente s = null;
+		
+		if(optional.isPresent()) {
+			s = optional.get();
+		}else {
+			throw new RuntimeException("Lo studente con id " + id + "non è stato trovato");
+		}
+		return s;
+	}
+
+	@Override
+	public void saveObject(Studente studente) {
+		studenteRepository.save(studente);
+		
+	}
+
+	@Override
+	public List<Studente> getAllObject() {
+		return studenteRepository;
+	}
+
+	@Override
+	public void deleteObjectById(int id) {
+		// TODO Auto-generated method stub
+		
+	}
+
+}

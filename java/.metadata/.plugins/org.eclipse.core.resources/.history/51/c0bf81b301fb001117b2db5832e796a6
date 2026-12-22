@@ -1,0 +1,42 @@
+package net.bcsoft.arturo.config;
+
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.springframework.boot.CommandLineRunner;
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+
+import net.bcsoft.arturo.model.Cliente;
+import net.bcsoft.arturo.model.Ordine;
+import net.bcsoft.arturo.repository.ClienteRepository;
+import net.bcsoft.arturo.repository.OrdineRepository;
+
+
+@Configuration
+public class LoadDb {
+	
+	private static final Logger log = LoggerFactory.getLogger(LoadDb.class);
+	
+	@Bean
+	CommandLineRunner initDatabase(ClienteRepository clienteRepository, OrdineRepository ordineRepository) {
+		
+		return args -> {
+			
+			try {
+				log.info("Caricamento dati" + clienteRepository.save(new Cliente("carmen", "rossi", new Ordine("Primo","Pasta alla carbonara"))));
+
+				
+			}catch(Exception e) {
+				
+			}
+			
+			
+			};
+			
+			
+			
+			
+			
+		}
+	
+}

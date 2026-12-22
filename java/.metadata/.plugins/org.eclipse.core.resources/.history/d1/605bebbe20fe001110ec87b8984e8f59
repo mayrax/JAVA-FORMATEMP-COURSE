@@ -1,0 +1,14 @@
+package net.bcsoft.arturo.dao;
+
+import java.util.List;
+
+public interface interfacciaDao<T> {
+
+    T save(T entity);
+
+    T findById(Long id);
+
+    List<T> findAll();
+
+    void deleteById(Long id);
+}

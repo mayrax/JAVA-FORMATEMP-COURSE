@@ -1,0 +1,52 @@
+package net.bcsoft.arturo.service;
+
+import org.springframework.stereotype.Service;
+
+import net.bcsoft.arturo.model.Cliente;
+
+
+@Service
+public class ClienteServiceImpl implements InterfacciaService<Cliente>{
+
+	
+	private final ClienteServiceImpl clienteRepository;
+	
+	public StudenteServiceImpl(ClienteServiceImpl clienteRepository) {
+		super();
+		this.clienteRepository = clienteRepository;
+	}
+
+	@Override
+	public Cliente getById(int id) {
+		// Optional è un contentitore e i suoi oggetti possono assumere valori null
+		// fatto per gestire in maniera sicura le eccezioni
+		Optional<Cliente> optional = studenteRepository.findById(id);
+		
+		Cliente c = null;
+		
+		if(optional.isPresent()) {
+			c = optional.get();
+		}else {
+			throw new RuntimeException("Lo studente con id " + id + "non è stato trovato");
+		}
+		return c;
+	}
+
+	@Override
+	public void save(Cliente cliente) {
+		clienteRepository.save(cliente);
+		
+	}
+
+	@Override
+	public List<Cliente> getAll() {
+		return clienteRepository;
+	}
+
+	@Override
+	public void deleteById(int id) {
+		clienteRepository.deleteById(id);
+		
+	}
+
+}

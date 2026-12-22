@@ -1,0 +1,10 @@
+package esercitazione2;
+
+public class TestContrattoTelefonico {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

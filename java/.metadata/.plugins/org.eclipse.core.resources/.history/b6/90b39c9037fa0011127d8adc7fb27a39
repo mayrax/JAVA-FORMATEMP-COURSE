@@ -1,0 +1,8 @@
+package net.bcsoft.primoProgettoSpringBoot.controller;
+
+
+
+@Controller
+public class Controller {
+
+}

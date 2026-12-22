@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="C:\Users\artur\Desktop\corso_java\java\primoProggettoSpringBoot"/>
+			<item value="C:\Users\artur\Desktop\corso_java\java\esercizioSpringXML"/>
+			<item value="C:\Users\artur\Desktop\corso_java\java\esercitazione3_B"/>
+			<item value="C:\Users\artur\Desktop\corso_java\java\esercitazione3_C"/>
+			<item value="C:\Users\artur\Desktop\corso_java\java\jdbc"/>
+			<item value="C:\Users\artur\Desktop\corso_java\java\esercizio-hibernate"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="All Catalogs"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+		</list>
+		<list key="groupId">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+			<item value="esercizioSpringPizza"/>
+			<item value="esercizioSpringComponent"/>
+			<item value="esercizioSpring"/>
+			<item value="esercitazione3_D"/>
+			<item value="esercitazione3_C"/>
+			<item value="esercizio-hibernate-2"/>
+			<item value="com.esempio"/>
+		</list>
+		<list key="name">
+			<item value="esercizioSpringPizza"/>
+			<item value="esercizioSpringComponent"/>
+			<item value="esercizioSpring"/>
+		</list>
+		<list key="artifactId">
+			<item value="esercizioSpringPizza"/>
+			<item value="esercizioSpringComponent"/>
+			<item value="esercizioSpring"/>
+			<item value="esercitazione3_D"/>
+			<item value="richiesta_ferie"/>
+			<item value="esercizio-hibernate-2"/>
+			<item value="esercizio-hibernate"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="C:\Users\artur\Downloads\esercizio-film"/>
+			<item value="C:\Users\artur\Desktop\corso_java\java\primoProggettoSpringBoot"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+</section>

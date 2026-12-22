@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+	<title>Persone</title>
+		<link href="style.css" rel="stylesheet"></link>
+</head>
+<body>
+	<table border = 1>
+	    <tr>
+	        <th>Numero tessera</th>
+	        <th>Scadenza</th>
+	        <th>Persona</th>
+	        <th>Seggio</th>
+	    </tr>
+		<tr th:each="tessera : ${listaTessere}">
+		    <td th:text="${tessera.numeroTessera}"></td>
+		    <td th:text="${tessera.scadenza}"></td>
+			<!-- mettendo solo un punto va in loop perchè richiama persona che richiama tessera -->
+		    <td th:text="${tessera.persona.nome + ' ' + tessera.persona.cognome}"></td>
+		    <td th:text="${tessera.seggio.codice + ' - ' + tessera.seggio.citta}"></td>
+		</tr>
+	</table>
+</body>
+</html>

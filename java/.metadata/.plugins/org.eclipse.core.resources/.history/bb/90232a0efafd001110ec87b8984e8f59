@@ -1,0 +1,7 @@
+package net.bcsoft.arturo.service;
+
+import net.bcsoft.arturo.model.SeggioElettorale;
+
+public class SaggioElettoraleService implements InterfacciaService<SeggioElettorale>{
+
+}

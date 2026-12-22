@@ -1,0 +1,12 @@
+package esercitazione2;
+
+public class TestContrattoTelefonico {
+
+	public static void main(String[] args) {
+		ContrattoTelefonico ct = new ContrattoTelefonico(32423434234L, "gianni");
+		
+		ContrattoFisso cf = new ContrattoFisso(36623421298L, "marco", "via martini 12, milano");
+
+	}
+
+}

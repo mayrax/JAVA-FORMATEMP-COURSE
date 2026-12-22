@@ -1,0 +1,55 @@
+package net.bcsoft.arturo.model;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
+
+@Entity
+@Table
+public class Matricola {
+	
+	@Id
+	@GeneratedValue(strategy = GenerationType.IDENTITY)
+	private int id;
+	
+	private String codice;
+
+	public Matricola() {
+		super();
+	}
+
+	public Matricola(int id, String codice) {
+		super();
+		this.id = id;
+		this.codice = codice;
+	}
+
+	public Matricola(String codice) {
+		super();
+		this.codice = codice;
+	}
+
+	public int getId() {
+		return id;
+	}
+
+	public void setId(int id) {
+		this.id = id;
+	}
+
+	public String getCodice() {
+		return codice;
+	}
+
+	public void setCodice(String codice) {
+		this.codice = codice;
+	}
+
+	@Override
+	public String toString() {
+		return "Matricola [id=" + id + ", codice=" + codice + "]";
+	}
+
+}

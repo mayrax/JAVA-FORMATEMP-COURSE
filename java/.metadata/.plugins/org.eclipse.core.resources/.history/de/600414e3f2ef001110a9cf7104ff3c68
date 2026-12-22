@@ -1,0 +1,17 @@
+package esercitazione2;
+
+public class TestMacchinetta {
+
+	public static void main(String[] args) {
+		
+		Macchinetta mac = new Macchinetta("illy");
+		Macchinetta mac1 = new Macchinetta("nespresso");
+		
+		mac.preparazioneCaffe("illy");
+		mac.preparazioneCaffe("nespresso");
+		
+		System.out.println(mac.getTotCaffe());
+
+	}
+
+}

@@ -1,0 +1,5 @@
+package net.bcsoft.arturo.repository;
+
+public class FilmDaoImpl {
+
+}

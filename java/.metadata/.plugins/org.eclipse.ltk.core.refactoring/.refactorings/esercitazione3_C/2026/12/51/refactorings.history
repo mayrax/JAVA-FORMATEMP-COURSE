@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Move element &apos;HibernateUtil.java&apos; to &apos;esercizio-hibernate-2/src/main/java/util&apos;&#x0D;&#x0A;- Original project: &apos;esercitazione3_C&apos;&#x0D;&#x0A;- Destination element: &apos;esercizio-hibernate-2/src/main/java/util&apos;&#x0D;&#x0A;- Original element: &apos;util.HibernateUtil.java&apos;&#x0D;&#x0A;- Update references to refactored element" description="Move compilation unit" destination="=esercizio-hibernate-2/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;util" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;util{HibernateUtil.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.move" patterns="*" policy="org.eclipse.jdt.ui.moveResources" qualified="false" references="true" stamp="1797329101950" units="1" version="1.0"/>
+</session>
